@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fbf4f1">
+    <meta name="description" content="Una invitación muy especial para celebrar mis quince años.">
+    <title>Mis 15 años | Una noche para recordar</title>
+    <link rel="icon" href="./assets/fotos/flor.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="hero" id="inicio">
+      <!-- CAMBIA la foto de portada en src. Usa una ruta relativa, por ejemplo ./assets/fotos/portada.jpg. -->
+      <img class="hero__photo" src="./assets/fotos/portada.svg" alt="Retrato de la quinceañera" fetchpriority="high">
+      <div class="hero__veil" aria-hidden="true"></div>
+      <div class="hero__content">
+        <p class="eyebrow hero__eyebrow">Una noche mágica está por comenzar</p>
+        <span class="hero__ornament" aria-hidden="true">✦</span>
+        <h1><span>MIS</span> 15 <span>AÑOS</span></h1>
+        <!-- CAMBIA aquí el nombre de la quinceañera. -->
+        <p class="hero__name">Isabella</p>
+        <p class="hero__date" data-event-date-label>12 · JUNIO · 2027</p>
+        <a class="button button--light" href="#bienvenida">Descubre la invitación <span aria-hidden="true">↓</span></a>
+      </div>
+      <span class="hero__side-note" aria-hidden="true">Un sueño que florece</span>
+    </header>
+
+    <main id="contenido">
+      <section class="section welcome-section" id="bienvenida" aria-labelledby="welcome-title">
+        <div class="section__intro">
+          <p class="eyebrow">La banda sonora de esta noche</p>
+          <h2 id="welcome-title">Un momento para <em>sentir</em></h2>
+        </div>
+        <div class="welcome-grid">
+          <article class="music-card">
+            <div class="music-card__cover" aria-hidden="true">
+              <span class="music-card__sparkle">✧</span>
+              <span class="music-card__flower">✿</span>
+              <span class="music-card__disc"></span>
+            </div>
+            <div class="music-card__body">
+              <p class="eyebrow">Dale play a mi canción favorita</p>
+              <!-- Actualiza título y artista en la lista tracks de script.js. -->
+              <h3 data-track-title>Un sueño por cumplir</h3>
+              <p class="music-card__artist" data-track-artist>Mi canción especial · Artista</p>
+              <audio data-audio preload="none"></audio>
+              <div class="player-controls" aria-label="Controles de reproducción">
+                <button class="icon-button" type="button" data-favorite aria-label="Marcar canción como favorita" aria-pressed="false"><span aria-hidden="true">♡</span></button>
+                <button class="icon-button" type="button" data-previous aria-label="Canción anterior"><span aria-hidden="true">↶</span></button>
+                <button class="play-button" type="button" data-play aria-label="Reproducir canción"><span aria-hidden="true">▶</span></button>
+                <button class="icon-button" type="button" data-next aria-label="Siguiente canción"><span aria-hidden="true">↷</span></button>
+                <span class="player-controls__spacer" aria-hidden="true"></span>
+              </div>
+              <p class="player-status" role="status" aria-live="polite" data-player-status>Agrega tu MP3 en assets/audio/ para escucharla aquí.</p>
+              <div class="audio-progress" aria-hidden="true"><span data-progress></span></div>
+            </div>
+          </article>
+
+          <article class="welcome-note">
+            <span class="welcome-note__mark" aria-hidden="true">“</span>
+            <p class="eyebrow">Con mucha ilusión</p>
+            <h3>¡Bienvenidos!</h3>
+            <p>Hoy comienza un capítulo nuevo, lleno de sueños, abrazos y momentos que guardaré para siempre. Me hace muy feliz compartirlo con las personas que quiero.</p>
+            <span class="signature">Con cariño, Isabella</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="parents-section" aria-labelledby="parents-title">
+        <div class="parents-section__image-wrap">
+          <!-- CAMBIA por una foto familiar o de infancia. -->
+          <img src="./assets/fotos/familia.svg" alt="Un recuerdo familiar lleno de cariño" loading="lazy">
+          <span class="image-caption">Mis primeros pasos, siempre de su mano</span>
+        </div>
+        <div class="parents-section__copy">
+          <p class="eyebrow">Mi raíz y mi hogar</p>
+          <h2 id="parents-title">Mis <em>Padres</em></h2>
+          <!-- CAMBIA aquí los nombres de tus padres. -->
+          <p class="parents-section__names">Carlos &amp; María</p>
+          <span class="gold-rule" aria-hidden="true"></span>
+          <p>Gracias por llenar mi vida de amor, por acompañarme en cada paso y por enseñarme a creer en mis sueños. A mi familia y amigos: gracias por estar aquí y hacer este día aún más especial.</p>
+          <p class="signature">Los quiero con todo mi corazón</p>
+        </div>
+      </section>
+
+      <section class="countdown-section section" aria-labelledby="countdown-title">
+        <!-- CAMBIA por una foto de transición o retrato. -->
+        <img class="countdown-section__photo" src="./assets/fotos/transicion.svg" alt="Un nuevo capítulo está por comenzar" loading="lazy">
+        <div class="countdown-section__overlay" aria-hidden="true"></div>
+        <div class="countdown-content">
+          <p class="eyebrow">La cuenta regresiva comienza</p>
+          <h2 id="countdown-title">Tan solo <em>faltan:</em></h2>
+          <div class="countdown" data-countdown aria-label="Cuenta regresiva hasta la celebración">
+            <div class="countdown__unit"><span data-days>000</span><small>días</small></div>
+            <span class="countdown__colon" aria-hidden="true">:</span>
+            <div class="countdown__unit"><span data-hours>00</span><small>horas</small></div>
+            <span class="countdown__colon" aria-hidden="true">:</span>
+            <div class="countdown__unit"><span data-minutes>00</span><small>minutos</small></div>
+            <span class="countdown__colon" aria-hidden="true">:</span>
+            <div class="countdown__unit"><span data-seconds>00</span><small>segundos</small></div>
+          </div>
+          <p class="countdown-content__note" data-countdown-message>Cada día me acerca a una noche que guardaré en el corazón.</p>
+        </div>
+      </section>
+
+      <section class="section memories-section" aria-labelledby="memories-title">
+        <div class="section__intro">
+          <p class="eyebrow">Pequeños instantes, grandes recuerdos</p>
+          <h2 id="memories-title">Mis <em>Recuerdos</em></h2>
+          <p class="section__lead">Un pedacito de mi historia hasta llegar a este día.</p>
+        </div>
+        <!-- GALERÍA: cambia las rutas de las fotos; duplica o elimina cualquier article para ajustar la cantidad. -->
+        <div class="gallery">
+          <figure class="polaroid polaroid--rose">
+            <img src="./assets/fotos/recuerdo-01.svg" alt="Un recuerdo especial de mi niñez" loading="lazy">
+            <figcaption>Un sueño que crecía</figcaption>
+          </figure>
+          <figure class="polaroid polaroid--sage">
+            <img src="./assets/fotos/recuerdo-02.svg" alt="Un día feliz rodeada de cariño" loading="lazy">
+            <figcaption>Risas que llevo conmigo</figcaption>
+          </figure>
+          <figure class="polaroid polaroid--lilac">
+            <img src="./assets/fotos/recuerdo-03.svg" alt="Un momento inolvidable" loading="lazy">
+            <figcaption>Mis personas favoritas</figcaption>
+          </figure>
+          <figure class="polaroid polaroid--gold">
+            <img src="./assets/fotos/recuerdo-04.svg" alt="Una aventura para recordar" loading="lazy">
+            <figcaption>Un día lleno de magia</figcaption>
+          </figure>
+          <figure class="polaroid polaroid--lilac">
+            <img src="./assets/fotos/recuerdo-05.svg" alt="Un recuerdo que siempre me hace sonreír" loading="lazy">
+            <figcaption>Momentos para siempre</figcaption>
+          </figure>
+          <figure class="polaroid polaroid--rose">
+            <img src="./assets/fotos/recuerdo-06.svg" alt="La ilusión de celebrar mis quince" loading="lazy">
+            <figcaption>Y este sueño se hace realidad</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="event-section" aria-labelledby="event-title">
+        <div class="event-section__flourish" aria-hidden="true">✿</div>
+        <div class="event-card">
+          <p class="eyebrow">Será una alegría celebrar contigo</p>
+          <h2 id="event-title">¿Cuándo y <em>dónde?</em></h2>
+          <div class="event-details">
+            <!-- CAMBIA la fecha, hora, salón y dirección. Actualiza también eventDate en script.js. -->
+            <div class="event-detail"><span class="event-detail__icon" aria-hidden="true">✧</span><div><small>La fecha</small><p data-event-date-text>Sábado, 12 de junio de 2027</p></div></div>
+            <div class="event-detail"><span class="event-detail__icon" aria-hidden="true">◷</span><div><small>La hora</small><p>7:00 p. m.</p></div></div>
+            <div class="event-detail"><span class="event-detail__icon" aria-hidden="true">⌂</span><div><small>El lugar</small><p>Jardín de los Rosales</p><p class="event-detail__address">Av. de la Celebración 123, tu ciudad</p></div></div>
+          </div>
+          <!-- CAMBIA el enlace por la ubicación exacta de tu evento en Google Maps. -->
+          <a class="button button--dark" href="https://www.google.com/maps/search/?api=1&amp;query=Jardin+de+los+Rosales" target="_blank" rel="noopener noreferrer">Ver ubicación <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="closing-section" aria-labelledby="closing-title">
+        <!-- CAMBIA por una foto para despedir la invitación. -->
+        <img class="closing-section__photo" src="./assets/fotos/cierre.svg" alt="Gracias por acompañarme en esta celebración" loading="lazy">
+        <div class="closing-section__veil" aria-hidden="true"></div>
+        <div class="closing-content">
+          <p class="eyebrow">Una última sorpresa</p>
+          <h2 id="closing-title">¡Captura el <em>mejor momento!</em></h2>
+          <p>Ayúdame a guardar cada sonrisa. Escanea el código o visita el álbum compartido para subir tus fotos y videos de esta noche.</p>
+          <!-- CAMBIA el QR por tu archivo PNG y el enlace por la carpeta compartida. -->
+          <a class="qr-link" href="https://drive.google.com/drive/my-drive" target="_blank" rel="noopener noreferrer" aria-label="Abrir el álbum compartido para subir fotos y videos">
+            <img src="./assets/qr/qr-fotos.svg" alt="Código QR de ejemplo; reemplázalo por tu código del álbum compartido" loading="lazy">
+          </a>
+          <a class="album-link" href="https://drive.google.com/drive/my-drive" target="_blank" rel="noopener noreferrer">Abrir álbum compartido <span aria-hidden="true">↗</span></a>
+          <p class="closing-content__thanks">Gracias por ser parte de mi historia.<br><span>¡Nos vemos en la pista!</span></p>
+          <p class="closing-content__signature">Con amor, Isabella <span aria-hidden="true">✧</span></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><a href="#inicio">Volver al inicio ↑</a><span>Hecho con amor para una noche inolvidable</span></footer>
+  </body>
+</html>
